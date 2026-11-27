@@ -72,4 +72,4 @@ This app is for cleaning, not security. Don't use it to stop someone else from u
 
 ## License
 
-[MIT](LICENSE) © 2026 Aksh Gupta
+[MIT](LICENSE) © 2026 Akurocks
